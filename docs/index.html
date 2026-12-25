@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Seoul Index · Find a procedure guide</title>
+  <meta name="description" content="Find Gangnam Beauty Guide articles by their English name, Korean name or abbreviation. An independent four-guide search demo.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img width="35" height="35" alt="" src="mark.svg">Seoul Index</div>
+    <button id="about" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.4"/></svg>About this demo</button>
+  </header>
+  <main>
+    <h1>Find a procedure guide</h1>
+    <p class="lead">Search Gangnam Beauty Guide by English name, Korean name or abbreviation.</p>
+    <search>
+      <div class="box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="m15.5 15.5 6 6"/></svg>
+        <input id="query" type="search" aria-label="Procedure name" placeholder="Search four guides" value="double eyelid" autocomplete="off" autocapitalize="off" maxlength="120" spellcheck="false">
+        <button id="clear" aria-label="Clear search" title="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="examples"><span>Try</span>
+        <button>DES</button><button lang="ko">쌍꺼풀 수술</button><button>nose job</button><button>revision</button>
+      </div>
+    </search>
+    <noscript>This search runs in JavaScript. You can also <a href="https://gangnambeautyguide.com/en/procedures/">browse the full directory</a>.</noscript>
+    <div class="bar">
+      <div role="status" aria-atomic="true" id="count"></div>
+      <button id="all">View all 4 guides</button>
+    </div>
+    <section id="results" aria-label="Procedure guides"></section>
+    <details>
+      <summary>Why do “double eyelid” and “DES” lead to the same guide?
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <p>Both names describe the same procedure. In the directory, the <a href="https://gangnambeautyguide.com/en/procedures/double-eyelid-surgery/" target="_blank" rel="noopener">full name</a> led to a short definition, while <a href="https://gangnambeautyguide.com/en/procedures/des/" target="_blank" rel="noopener">DES</a> led to the detailed guide. This demo points both names and <span lang="ko">쌍꺼풀 수술</span> to the detailed guide.</p>
+      <p>Revision has its own entry. Try <button id="compare">DES revision</button> to see the difference.</p>
+    </details>
+  </main>
+  <footer>Independent prototype for Gangnam Beauty Guide<span>Searches stay on this device</span></footer>
+  <template id="card">
+    <article>
+      <div class="art"><img alt=""></div>
+      <div class="copy">
+        <div class="kind"></div>
+        <h2></h2>
+        <div class="names"><span lang="ko"></span><button class="copy-ko" title="Copy Korean name"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg><span>Copy</span></button></div>
+        <p class="source"></p>
+        <a target="_blank" rel="noopener">Open guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+      </div>
+    </article>
+  </template>
+  <dialog aria-labelledby="about-title">
+    <form method="dialog"><button aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+    <h2 id="about-title">About Seoul Index</h2>
+    <p>This independent search prototype covers four English guides on Gangnam Beauty Guide. It pairs each article with common names in English and Korean.</p>
+    <p>Try a name from a clinic listing. You can copy the Korean term to search elsewhere. An exact name opens up one result. A partial name may suggest several.</p>
+    <p>The list is curated. Search runs in your browser without sending your words to an AI service. The links open the original site, which controls its own content.</p>
+    <a href="https://gangnambeautyguide.com/en/procedures/" target="_blank" rel="noopener">Browse the full directory</a>
+  </dialog>
+</body>
+</html>

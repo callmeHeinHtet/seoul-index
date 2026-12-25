@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="iris" x2="0" y2="1">
+      <stop stop-color="#281f54"/><stop offset=".52" stop-color="#7257be"/><stop offset="1" stop-color="#b39af7"/>
+    </linearGradient>
+    <linearGradient id="wash" x2=".4" y2="1">
+      <stop stop-color="#e6e0fb" stop-opacity="0"/><stop offset="1" stop-color="#ac94ef"/>
+    </linearGradient>
+    <path id="star" d="M0-16Q1 0 13 0 1 0 0 16-1 0-13 0-1 0 0-16" fill="white"/>
+    <path id="lid" d="M53 174Q63 172 78 158C124 110 175 109 227 145L244 151C219 167 196 188 153 191Q103 193 74 178Z"/>
+    <clipPath id="inner"><use href="#lid"/></clipPath>
+  </defs>
+  <path d="M49 157Q127 51 253 127Q160 103 100 148L67 174Z" fill="url(#wash)" opacity=".5"/>
+  <path d="M44 110C78 75 118 72 168 76Q224 79 268 111C218 91 198 90 161 89Q82 86 44 110" fill="#54407f"/>
+  <path d="M43 104Q132 36 264 106" stroke="#584289" opacity=".6"/>
+  <path d="M60 157Q136 66 236 135Q145 76 60 157" fill="#59418d"/>
+  <use href="#lid" fill="#fff"/>
+  <g clip-path="url(#inner)">
+    <ellipse cx="152" cy="151" rx="43" ry="44" fill="url(#iris)" stroke="#34235d" stroke-width="3"/>
+    <circle cx="152" cy="151" r="33" stroke="#d9c5ff" stroke-width="10" stroke-dasharray="1 5" opacity=".55"/>
+    <circle cx="152" cy="151" r="23" fill="#2d214f"/>
+    <path d="M36 154Q148 66 270 147L220 158Q136 118 36 182" fill="#211639" opacity=".12"/>
+    <circle cx="134" cy="140" r="8" fill="white"/>
+    <circle cx="146" cy="145" r="2.5" fill="white"/>
+    <use href="#star" transform="translate(173 166) scale(.58)"/>
+  </g>
+  <g fill="#2d224e">
+    <path d="M50 175Q62 171 78 154C126 102 175 107 225 139Q245 151 262 134Q251 150 241 154C205 143 196 126 151 125Q112 124 78 160Q61 176 50 175"/>
+    <path d="M205 134Q232 144 246 116Q236 145 220 143M189 124Q214 128 222 106Q218 130 202 133M175 120Q193 120 197 104Q195 120 188 124M222 144Q250 150 265 145L238 156"/>
+    <path d="M55 175Q63 175 74 177C128 200 193 191 240 152Q208 190 151 192Q103 193 74 179Z"/>
+    <path d="M181 188Q191 189 196 197Q189 185 183 186M204 179Q214 179 219 186Q214 177 208 176M219 170Q233 171 236 175Q232 168 224 167"/>
+  </g>
+  <path d="M93 192Q139 211 190 196Q145 216 93 192" fill="#8f78c9"/>
+  <use href="#star" x="63" y="199"/><use href="#star" transform="translate(82 212) scale(.45)"/>
+  <use href="#star" transform="translate(241 84) scale(.8)"/>
+</svg>

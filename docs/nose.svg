@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="blush" x2=".9" y2=".3">
+      <stop stop-color="#f8e2df" stop-opacity="0"/><stop offset="1" stop-color="#f0bcb9"/>
+    </linearGradient>
+    <path id="star" d="M0-16Q1 0 13 0 1 0 0 16-1 0-13 0-1 0 0-16" fill="white"/>
+  </defs>
+  <path d="M151 84C161 119 186 135 203 144Q219 156 198 165C181 170 170 169 169 185C157 162 112 193 128 136Z" fill="url(#blush)"/>
+  <path d="M119 215Q141 211 164 201Q180 204 171 213Q183 230 155 231Q138 230 119 215" fill="#db878d"/>
+  <g stroke="#502c43" stroke-width="2.3" stroke-linecap="round">
+    <path d="M150 31C175 63 142 72 157 99Q171 126 203 144C218 156 203 166 186 167Q160 171 175 204Q178 209 171 213Q180 228 165 230Q155 233 161 246Q173 275 130 272"/>
+    <path d="M171 213C157 210 148 218 120 215M137 175C114 174 128 150 135 151" stroke-width="1.6"/>
+  </g>
+  <path d="M138 170C142 162 150 160 161 169Q151 167 143 171Z" fill="#703b53"/>
+  <path d="M60 60Q105 40 140 69Q97 53 60 60M76 86Q91 101 134 90Q94 112 76 86M115 95L128 103L120 92M101 96Q106 104 110 104L107 95M85 92Q89 101 94 102L92 95" fill="#502c43"/>
+  <path d="M66 76Q107 92 134 82M91 110Q111 113 122 107" stroke="#a66777" stroke-width="1.3"/>
+  <use href="#star" x="212" y="103"/><use href="#star" transform="translate(227 114) scale(.5)"/><use href="#star" x="82" y="181"/>
+</svg>
